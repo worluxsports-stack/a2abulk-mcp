@@ -1,0 +1,11 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["worluxsports-stack"],
+  "name": "A2ABulk Wholesale MCP",
+  "description": "Factory-direct ready-to-ship master-carton B2B wholesale marketplace (60 SKUs across eyewear, pure titanium, zirconia ceramic tools, knitwear, and activewear) with live 4PX freight quoting and instant Proforma Invoices.",
+  "homepage": "https://a2abulk.com",
+  "remote": {
+    "transport": "streamable-http",
+    "url": "https://a2abulk.com/mcp"
+  }
+}

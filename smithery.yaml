@@ -1,0 +1,8 @@
+# Smithery remote MCP configuration for A2ABulk Wholesale
+startCommand:
+  type: http
+  url: https://a2abulk.com/mcp
+  configSchema:
+    type: object
+    properties: {}
+    required: []
