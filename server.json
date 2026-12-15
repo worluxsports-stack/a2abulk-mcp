@@ -1,8 +1,15 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.worluxsports-stack/a2abulk-mcp",
-  "description": "Machine-first B2B master-carton wholesale MCP server: search 60 ready-to-ship factory lots across 5 categories, build budget/CBM mixes, calculate live 4PX DDP/Air/Sea freight, lock 72h signed quotes, and issue Proforma Invoices.",
-  "version": "1.1.0",
+  "title": "A2ABulk Wholesale",
+  "description": "Factory-direct B2B master-carton wholesale: 80+ live lots, 4PX freight quotes & Proforma Invoices.",
+  "version": "1.2.0",
+  "icons": [
+    {
+      "src": "https://pub-e904a950da6e4dbbb13a661ea696ca4a.r2.dev/a2abulk/brand-kit/a2abulk-logo-v2-duala.png",
+      "mimeType": "image/png"
+    }
+  ],
   "repository": {
     "url": "https://github.com/worluxsports-stack/a2abulk-mcp",
     "source": "github"
