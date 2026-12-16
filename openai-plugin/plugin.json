@@ -1,0 +1,53 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "a2abulk-wholesale",
+  "version": "1.2.0",
+  "description": "Factory-direct ready-to-ship master-carton B2B wholesale catalog, live 4PX DDP landed freight quotes, and mixed-carton Proforma Invoices.",
+  "author": {
+    "name": "Xiamen Moushi Commerce & Trade Co., Ltd. (WORLUX Supply Group)",
+    "email": "wholesale@a2abulk.com",
+    "url": "https://a2abulk.com"
+  },
+  "homepage": "https://a2abulk.com/developers",
+  "repository": "https://github.com/worluxsports-stack/a2abulk-mcp",
+  "license": "MIT",
+  "keywords": [
+    "b2b",
+    "wholesale",
+    "procurement",
+    "supply-chain",
+    "master-carton",
+    "ddp-freight",
+    "eyewear",
+    "titanium",
+    "outdoor"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "A2ABulk Wholesale",
+        "shortDescription": "Master-carton B2B wholesale",
+        "longDescription": "Connect directly to A2ABulk's factory-direct, ready-to-ship master-carton wholesale catalog (80+ live lots and 1,500+ 1:1 variants across sports eyewear, ski goggles, titanium drinkware, ceramic tools, headwear, ski gloves, and helmets). Search stocked lots starting at 1 master carton MOQ, inspect verified carton dimensions/weight/CBM and HS codes, optimize multi-SKU assortments to a target budget, compare live 4PX DDP Sea/Matson/Air/Express/FOB/EXW landed quotes, and issue 72-hour locked Proforma Invoices. Strictly ready-to-ship factory stock: no single-unit retail and no private-label customization.",
+        "developerName": "Xiamen Moushi Commerce & Trade Co., Ltd.",
+        "category": "Productivity",
+        "capabilities": [
+          "Search ready-to-ship factory wholesale master cartons",
+          "Inspect verified carton dimensions, weight, CBM, and HS codes",
+          "Build multi-SKU budget mixes and live 4PX DDP landed quotes",
+          "Create confirmed wholesale Purchase Orders and check order status"
+        ],
+        "websiteURL": "https://a2abulk.com",
+        "privacyPolicyURL": "https://a2abulk.com/privacy",
+        "termsOfServiceURL": "https://a2abulk.com/policies",
+        "defaultPrompt": [
+          "Search A2ABulk for ready-to-ship polarized cycling sunglasses under $500 per carton.",
+          "Get master carton specs, CBM, and tier prices for SKU A2A-KC02.",
+          "Build a mixed-carton DDP sea freight quote to US ZIP 90001 for 2 cartons of eyewear."
+        ],
+        "brandColor": "#111315",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

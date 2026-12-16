@@ -1,6 +1,6 @@
 # A2ABulk MCP — 分发仓库交接单（HANDOFF）
 
-- **最后更新**：2026-12-16 08:47（UTC+8）
+- **最后更新**：2026-12-16 10:06（UTC+8，完成 OpenAI Plugins 目录标准 Agent Plugins 1.0 `.zip` 提交包制作与 Schema 校验）
 - **主分支**：`main`（公开仓库 `https://github.com/worluxsports-stack/a2abulk-mcp`）
 - **当前发布版本**：`v1.2.0`（Release：`https://github.com/worluxsports-stack/a2abulk-mcp/releases/tag/v1.2.0`）
 - **线上远程 MCP 端点**：`https://a2abulk.com/mcp`（Streamable HTTP `2025-03-26`，免 API Key 即可发现、查箱规、比价与锁报价）
@@ -29,7 +29,7 @@
 | **remote-mcp.com / `jaw9c/awesome-remote-mcp-servers`**（1,245 Stars） | **PR 待合并** | `https://github.com/jaw9c/awesome-remote-mcp-servers/pull/4198` |
 | **mcp.so（`chatmcp/mcpso`）** | **免费队列待收录** | `https://github.com/chatmcp/mcpso/issues/9915` |
 | **mcpservers.org**（`wong2/awesome-mcp-servers`，4,428 Stars） | **已过校验待审核** | 已通过 `https://mcpservers.org/submit` 自动核验提交（预计 ≤2 周通知 `wholesale@a2abulk.com`） |
-| **ChatGPT GPT Store（Custom GPT）** | **平台侧暂锁只读** | 实测 Plus 账号登录 `chatgpt.com/gpts/editor` 被 OpenAI 服务端锁为 `只读`（`GPT 创建和编辑功能目前不可用`），待 OpenAI 恢复后粘贴现成配置；但远程 MCP `https://a2abulk.com/mcp` 已可直接通过 ChatGPT 连接器接入 |
+| **ChatGPT / Codex Plugins 目录（`platform.openai.com/plugins`）** | **提交包已就绪 · 待过人机验证上传** | 旧版 `/gpts/editor` 已彻底下线为只读；新版免费目录 `platform.openai.com/plugins` 改为上传标准 Agent Plugins 1.0 `.zip`（含 `plugin.json` + `mcp.json` + `skills/wholesale-sourcing/SKILL.md` + `assets/icon.png`）。源码已落入本仓库 [openai-plugin/](../openai-plugin/) 并校验通过，待老板点过 `platform.openai.com` 的 Cloudflare Turnstile 复选框后直接上传跑自动扫描 |
 | **PulseMCP** | **官方已暂停手工提交** | 官网指引“发到 Official MCP Registry 后自动抓取”——前置条件已满足 |
 | **Smithery（`smithery.ai`）** | **平台已关停自助上架** | 并入 Arcade 后已于 2026-10-31 永久停用自助上架与 CLI |
 
@@ -37,7 +37,7 @@
 
 ## 二、妥协与未补齐清单
 
-1. **ChatGPT Custom GPT Builder 被 OpenAI 平台侧锁定只读**：非代码问题（`openapi.json` v1.2.0 与 `/policies` 均已 100% 合规就绪），待 OpenAI 解除 `GPT 创建和编辑功能目前不可用` 限制后 30 秒即可一键导入发布。
-2. **Glama 与 A2A Registry 仍为公开可用但 `Unclaimed` 状态**：老板尚未在 Glama 页面点 GitHub 一键登录认领（不影响现有 A 级评分与全球调用）。
+1. **OpenAI Plugins 目录（`platform.openai.com/plugins`）当前卡在 Cloudflare Turnstile 人机验证**：已严守安全红线未触碰验证框；新版 Agent Plugins 1.0 提交包（`openai-plugin/` → `a2abulk-wholesale-plugin.zip`）已按官方 `plugin.schema.json` / `mcp.schema.json` 打包就绪，待老板在浏览器窗格勾选人机验证后即可上传过扫描、核验组织实名/域名所有权并提审。
+2. **Claude 官方目录（`claude.ai/directory/manage`）按老板决策暂缓**：因需付费 Pro（`$20/月`，且人工审核周期可能超 30 天），待店铺与 Hub 数据进一步完善后再开启提审；独立隐私页 `https://a2abulk.com/privacy` 与 6/6 MCP 工具 `annotations` 均已提前就绪。
 3. **GMC `20 / 20` 商品处于 Google 标准初始审核期（≤3 工作日）**，全站零报警项；后续 Hub 每补齐一批 `<= $1,500` `instant_checkout` 实测箱规商品将按 24h 定时源自动入流。
 4. **4 个社区免费目录/PR 处于正常审稿排队期**：`ai-boost#377`、`jaw9c#4198`、`mcpso#9915`、`mcpservers.org`。
