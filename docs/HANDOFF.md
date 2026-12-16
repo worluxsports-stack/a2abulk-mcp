@@ -20,7 +20,7 @@
 | 平台 | 状态 | 真实凭证 URL / 结论 |
 | :--- | :---: | :--- |
 | **Official MCP Registry**（官方总注册表） | **已上线激活** | `https://registry.modelcontextprotocol.io/v0.1/servers?search=a2abulk`（`io.github.worluxsports-stack/a2abulk-mcp` `v1.2.0`，`status: active`，GitHub Actions Run `49611378725`） |
-| **Glama MCP Connectors & Servers** | **已自动上线 · A 级** | `https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp`（**Healthy / 100% 在线 / TDQS Grade A 3.9/5.0 / 6/6 工具全可见**；官网 `a2abulk.com/developers` 已挂回链徽章；已加固 `get_lot_carton_spec` Schema 待下次重评冲全 A） |
+| **Glama MCP Connectors & Servers** | **已官方认领 · 100% 满配 · 4.0/5 A** | `https://glama.ai/mcp/connectors/io.github.worluxsports-stack/a2abulk-mcp`（**Ownership verified / Profile 100% / Healthy / 4.0/5 A / 6/6 工具全部通过 Claude `title` + `annotations` 绿标校验**；已上传 Logo、`E-commerce & Retail` / `Logistics & Shipping` / `ERP Systems` 三分类、Publisher 与 Support 全满配） |
 | **punkpeye/awesome-remote-mcp-servers**（5,824 Stars） | **已正式合并上线** | `https://github.com/punkpeye/awesome-remote-mcp-servers/pull/8636`（**MERGED** at `2026-12-16 07:37 UTC+8`，已永久收录至 `E-Commerce` 类目） |
 | **A2A Registry**（Google A2A 开放注册表） | **已免费上线激活** | `https://www.a2a-registry.org/agent/com.a2abulk.a2abulk_wholesale_procurement_agent`（自动扫描 A2A v1.0 `agent.json`，全部 3 项技能公开可查） |
 | **Google Merchant Center 免费商品流** | **6/6 配置完成 · 20/20 审核中** | Account **A2ABulk**（ID `5935267891` · 数据源 `10804737101` · `https://a2abulk.com/feeds/google-merchant.xml`）；`a2abulk.com` 已验证认领、美向运费/退货政策均生效、官方数字类目 `178` 与 `adult`/`unisex` 已刷入，**`Needs attention: 0`、`Not approved: 0`、`Under review: 20/20`**（等 ≤3 工作日初始审核放量） |
