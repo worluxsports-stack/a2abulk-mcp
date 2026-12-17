@@ -61,8 +61,8 @@ claude mcp add --transport http a2abulk https://a2abulk.com/mcp
 | `search_bulk_lots` | Filter 80+ live ready-to-ship master-carton lots by category, keyword, HS code, certification (`CE`, `FDA`, `LFGB`, `TA1`, `OEKO-TEX`, `VDE`), or `max_unit_price`. Returns carton pricing, CBM, origin port, and OEM handoff URL. |
 | `get_lot_carton_spec` | Fetch full carton-level technical specifications and all selectable 1:1 `variants[]` (`hub_variant_id`, `variant_code`, independent tiered EXW prices, `units_per_carton`, `L×W×H cm`, `G.W./N.W. kg`, `CBM`, `origin_port`, `checkout_mode`). |
 | `build_budget_mix` | Deterministically assemble a diversified multi-category mixed-carton wholesale trial order within a target USD `budget_usd` and optional `max_cbm`. |
-| `create_landed_quote` | Lock a deterministic 72-hour signed multi-carton quote (`QT-...`) with exact `hub_variant_id` / `variant_code` selection and live multi-channel freight comparison (4PX Sea DDP, Matson Fast Sea 12d, Bulk Sea LCL/FBA, Air DDP, Express Air, FOB, EXW). Auto-picks the lowest-cost DDP channel when `shipping_mode` is omitted. |
-| `create_purchase_order` | Convert a valid Quote ID (`QT-...`) into a formal B2B Purchase Order (`PO-...`) with 48-hour stock reservation, printable Proforma Invoice URL (`/pi/PO-...`), optional PayPal/card instant-checkout `payment_url` (`<= $1,500` eligible lots), and USD/EUR wire details. Supports `idempotency_key`. |
+| `create_landed_quote` | Lock a deterministic 72-hour signed multi-carton quote (`QT-...`) plus a 24-hour HMAC-SHA256 `quote_token` (`quote_token_expires_at`) with exact `hub_variant_id` / `variant_code` selection and live multi-channel freight comparison (4PX Sea DDP, Matson Fast Sea 12d, Bulk Sea LCL/FBA, Air DDP, Express Air, FOB, EXW). Auto-picks the lowest-cost DDP channel when `shipping_mode` is omitted. |
+| `create_purchase_order` | Convert a valid Quote ID (`QT-...`) — and optional signed `quote_token` (verified server-side for HS256 signature, expiry, and SKU/carton parity) — into a formal B2B Purchase Order (`PO-...`) with 48-hour stock reservation, printable Proforma Invoice URL (`/pi/PO-...`), optional PayPal/card instant-checkout `payment_url` (`<= $1,500` eligible lots), and USD/EUR wire details. Supports `idempotency_key`. |
 | `get_order_status` | Retrieve live status, totals, tracking number, and Proforma Invoice link for a Purchase Order (`PO-...`). |
 
 ---
@@ -85,9 +85,10 @@ curl -s -X POST https://a2abulk.com/mcp \
 
 ## Companion Machine-Readable Endpoints & Human Buyer Tools
 - **MCP Endpoint**: https://a2abulk.com/mcp
-- **Google A2A Agent Card**: https://a2abulk.com/.well-known/agent.json
+- **Google A2A Agent Card (v1.0 · SSE Streaming Enabled)**: https://a2abulk.com/.well-known/agent-card.json (and https://a2abulk.com/.well-known/agent.json)
 - **Universal Commerce Profile**: https://a2abulk.com/.well-known/ucp
 - **OpenAPI 3.1 Spec**: https://a2abulk.com/openapi.json
+- **Per-SKU Markdown Spec Sheets**: Send `Accept: text/markdown` to `https://a2abulk.com/lots/{sku}` or fetch `https://a2abulk.com/lots/{sku}/markdown`
 - **LLM Catalog Index**: https://a2abulk.com/llms.txt (and https://a2abulk.com/llms-full.txt)
 - **Developer Docs**: https://a2abulk.com/developers
 - **Global Carton Cart & Mixed-Carton Builder**: https://a2abulk.com/quote
