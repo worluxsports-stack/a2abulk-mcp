@@ -1,6 +1,6 @@
 # A2ABulk MCP — 分发仓库交接单（HANDOFF）
 
-- **最后更新**：2026-12-16 10:06（UTC+8，完成 OpenAI Plugins 目录标准 Agent Plugins 1.0 `.zip` 提交包制作与 Schema 校验）
+- **最后更新**：2026-12-19 11:17（UTC+8，完成 `ai-boost/awesome-a2a` 重提合规新 PR `#389` 并核清 `jaw9c#4198` 批量关闭状态）
 - **主分支**：`main`（公开仓库 `https://github.com/worluxsports-stack/a2abulk-mcp`）
 - **当前发布版本**：`v1.2.0`（Release：`https://github.com/worluxsports-stack/a2abulk-mcp/releases/tag/v1.2.0`）
 - **线上远程 MCP 端点**：`https://a2abulk.com/mcp`（Streamable HTTP `2025-03-26`，免 API Key 即可发现、查箱规、比价与锁报价）
@@ -25,8 +25,8 @@
 | **A2A Registry**（Google A2A 开放注册表） | **已免费上线激活** | `https://www.a2a-registry.org/agent/com.a2abulk.a2abulk_wholesale_procurement_agent`（自动扫描 A2A v1.0 `agent.json`，全部 3 项技能公开可查） |
 | **Google Merchant Center 免费商品流** | **6/6 配置完成 · 20/20 审核中** | Account **A2ABulk**（ID `5935267891` · 数据源 `10804737101` · `https://a2abulk.com/feeds/google-merchant.xml`）；`a2abulk.com` 已验证认领、美向运费/退货政策均生效、官方数字类目 `178` 与 `adult`/`unisex` 已刷入，**`Needs attention: 0`、`Not approved: 0`、`Under review: 20/20`**（等 ≤3 工作日初始审核放量） |
 | **GitHub 公开仓库 + v1.2.0 Release** | **已上线** | `https://github.com/worluxsports-stack/a2abulk-mcp/releases/tag/v1.2.0` |
-| **ai-boost/awesome-a2a**（722 Stars） | **PR 待合并** | `https://github.com/ai-boost/awesome-a2a/pull/377` |
-| **remote-mcp.com / `jaw9c/awesome-remote-mcp-servers`**（1,245 Stars） | **PR 待合并** | `https://github.com/jaw9c/awesome-remote-mcp-servers/pull/4198` |
+| **ai-boost/awesome-a2a**（722 Stars） | **合规新 PR `#389` 待合并** | 原 `#377` 因协议升级前返 `-32601` 关闭；2026-12-19 实测 `/a2a` v1.0 `SendMessage` 返 `HTTP 200` + `TASK_STATE_COMPLETED`（164 Lot），已重开新 PR `https://github.com/ai-boost/awesome-a2a/pull/389` |
+| **remote-mcp.com / `jaw9c/awesome-remote-mcp-servers`**（1,245 Stars） | **已止损（仓库批量关单）** | `#4198` 与同期 8/8 外部 PR 于 2026-12-16 均被维护者零评论关闭（仅留头部大厂），不再重提 |
 | **mcp.so（`chatmcp/mcpso`）** | **免费队列待收录** | `https://github.com/chatmcp/mcpso/issues/9915` |
 | **mcpservers.org**（`wong2/awesome-mcp-servers`，4,428 Stars） | **已过校验待审核** | 已通过 `https://mcpservers.org/submit` 自动核验提交（预计 ≤2 周通知 `wholesale@a2abulk.com`） |
 | **ChatGPT / Codex Plugins 目录（`platform.openai.com/plugins`）** | **提交包已就绪 · 待过人机验证上传** | 旧版 `/gpts/editor` 已彻底下线为只读；新版免费目录 `platform.openai.com/plugins` 改为上传标准 Agent Plugins 1.0 `.zip`（含 `plugin.json` + `mcp.json` + `skills/wholesale-sourcing/SKILL.md` + `assets/icon.png`）。源码已落入本仓库 [openai-plugin/](../openai-plugin/) 并校验通过，待老板点过 `platform.openai.com` 的 Cloudflare Turnstile 复选框后直接上传跑自动扫描 |
@@ -40,4 +40,4 @@
 1. **OpenAI Plugins 目录（`platform.openai.com/plugins`）当前卡在 Cloudflare Turnstile 人机验证**：已严守安全红线未触碰验证框；新版 Agent Plugins 1.0 提交包（`openai-plugin/` → `a2abulk-wholesale-plugin.zip`）已按官方 `plugin.schema.json` / `mcp.schema.json` 打包就绪，待老板在浏览器窗格勾选人机验证后即可上传过扫描、核验组织实名/域名所有权并提审。
 2. **Claude 官方目录（`claude.ai/directory/manage`）按老板决策暂缓**：因需付费 Pro（`$20/月`，且人工审核周期可能超 30 天），待店铺与 Hub 数据进一步完善后再开启提审；独立隐私页 `https://a2abulk.com/privacy` 与 6/6 MCP 工具 `annotations` 均已提前就绪。
 3. **GMC `20 / 20` 商品处于 Google 标准初始审核期（≤3 工作日）**，全站零报警项；后续 Hub 每补齐一批 `<= $1,500` `instant_checkout` 实测箱规商品将按 24h 定时源自动入流。
-4. **4 个社区免费目录/PR 处于正常审稿排队期**：`ai-boost#377`、`jaw9c#4198`、`mcpso#9915`、`mcpservers.org`。
+4. **3 个社区免费目录/PR 处于正常审稿排队期**：`ai-boost#389`（2026-12-19 合规重提）、`mcpso#9915`、`mcpservers.org`（`jaw9c#4198` 已确认属仓库收紧白名单批量关单，正式止损）。
