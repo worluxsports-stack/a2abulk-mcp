@@ -2,7 +2,7 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "maintainers": ["worluxsports-stack"],
   "name": "A2ABulk Wholesale MCP",
-  "description": "Factory-direct ready-to-ship master-carton B2B wholesale marketplace (80+ live lots & 1,500+ 1:1 variants across eyewear, ski goggles & helmets, winter gloves & headwear, pure titanium, zirconia ceramic safety tools, and activewear) with real-time multi-channel 4PX Sea/Matson/Air/Express freight quoting, 72h signed quotes, and instant Proforma Invoices.",
+  "description": "Factory-direct ready-to-ship master-carton B2B wholesale marketplace (340+ live lots across eyewear, ski goggles & helmets, headwear & winter gloves, pure titanium, zirconia ceramic safety tools, activewear, safety footwear, and powered workwear) with real-time 4PX Sea/Matson/Air/Express DDP quoting, 24h HMAC-signed quote tokens, A2A v1.0 SSE streaming, and instant Proforma Invoices.",
   "homepage": "https://a2abulk.com",
   "remote": {
     "transport": "streamable-http",

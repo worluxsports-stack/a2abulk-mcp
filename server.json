@@ -2,11 +2,11 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.worluxsports-stack/a2abulk-mcp",
   "title": "A2ABulk Wholesale",
-  "description": "Factory-direct B2B master-carton wholesale: 80+ live lots, 4PX freight quotes & Proforma Invoices.",
-  "version": "1.2.0",
+  "description": "Factory-direct B2B master-carton wholesale: 340+ live lots, 4PX DDP quotes & signed PIs.",
+  "version": "1.3.0",
   "icons": [
     {
-      "src": "https://pub-e904a950da6e4dbbb13a661ea696ca4a.r2.dev/a2abulk/brand-kit/a2abulk-logo-v2-duala.png",
+      "src": "https://media.worlux.com/a2abulk/brand-kit/a2abulk-logo-v2-duala.png",
       "mimeType": "image/png"
     }
   ],

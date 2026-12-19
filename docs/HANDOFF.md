@@ -1,8 +1,8 @@
 # A2ABulk MCP — 分发仓库交接单（HANDOFF）
 
-- **最后更新**：2026-12-19 11:17（UTC+8，完成 `ai-boost/awesome-a2a` 重提合规新 PR `#389` 并核清 `jaw9c#4198` 批量关闭状态）
+- **最后更新**：2026-12-19 16:45（UTC+8，**发布 `v1.3.0` 并自动刷新 Official MCP Registry**：① 将 `server.json` 图标从即将下线的旧 `r2.dev` 迁至 `https://media.worlux.com/a2abulk/brand-kit/a2abulk-logo-v2-duala.png`，并同步更新 `server.json` / `glama.json` / `README.md` / `openai-plugin/plugin.json` 至最新货盘口径（**340+ 款在售现货 · 7 大类目新增 `footwear` 劳保鞋与 `workwear` 智能工装 · 24h `quote_token` 签名与 A2A SSE 流式**）；② 推送 `v1.3.0` Tag 触发 `.github/workflows/publish-mcp-registry.yml` OIDC 自动同步 Official MCP Registry 并验证 `v1.3.0` 线上生效；③ 核清 `ai-boost/awesome-a2a#389`（`OPEN` 待合入）、Glama（`200` 4.0/5 A）、A2A Registry（`200`）与 `mcpso#9915`（`OPEN`）零重复提交；接续 `11:17` `ab78b40`）
 - **主分支**：`main`（公开仓库 `https://github.com/worluxsports-stack/a2abulk-mcp`）
-- **当前发布版本**：`v1.2.0`（Release：`https://github.com/worluxsports-stack/a2abulk-mcp/releases/tag/v1.2.0`）
+- **当前发布版本**：`v1.3.0`（Release：`https://github.com/worluxsports-stack/a2abulk-mcp/releases/tag/v1.3.0`）
 - **线上远程 MCP 端点**：`https://a2abulk.com/mcp`（Streamable HTTP `2025-03-26`，免 API Key 即可发现、查箱规、比价与锁报价）
 
 ---
